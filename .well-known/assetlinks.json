@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.wassimfertas.kids",
+    "sha256_cert_fingerprints": ["C3:5D:5C:49:1C:2E:CC:C8:F4:EC:36:FD:54:2C:A8:88:01:2C:DE:93:1C:DC:6B:D5:CE:D3:90:BE:9B:81:22:4B"]
+  }
+}]
